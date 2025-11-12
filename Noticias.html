@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador de Notícias</title>
+    <!-- Carrega o Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Carrega a fonte Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Script do Google Custom Search Engine -->
+    <script async src="https://cse.google.com/cse.js?cx=b2a4a990446d24895"></script>
+    
+    <style>
+        /* Define a fonte Inter como padrão */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-start justify-center p-4 sm:p-8">
+
+    <div class="w-full max-w-2xl bg-white shadow-2xl rounded-2xl p-6 sm:p-10">
+        <header class="text-center mb-8">
+            <h1 class="text-3xl sm:text-4xl font-bold text-gray-800">
+                Buscador de Notícias
+            </h1>
+            <p class="text-gray-600 mt-2">
+                Use a barra abaixo para buscar as últimas notícias.
+            </p>
+        </header>
+
+        <!-- Formulário de Busca e Resultados (agora controlados pelo Google CSE) -->
+        <div class="gcse-search"></div>
+
+    </div>
+
+    <!-- 
+        Todo o script anterior da API Gemini foi removido.
+        O script do Google CSE (carregado no <head>) agora gerencia 
+        a funcionalidade de busca e a exibição dos resultados
+        dentro do <div class="gcse-search">.
+    -->
+</body>
+</html>
